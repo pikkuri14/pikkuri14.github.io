@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fikri Fauzi | Robotics and IoT Engineer</title>
+<meta name="description" content="Robotics and IoT engineer in Indonesia. Projects in robot navigation, sensor fusion, mine monitoring and environmental sensing.">
+<meta property="og:title" content="Fikri Fauzi | Robotics and IoT Engineer">
+<meta property="og:description" content="Robotics and IoT engineer in Indonesia. Projects in robot navigation, sensor fusion, mine monitoring and environmental sensing.">
+<meta property="og:image" content="https://pikkuri14.github.io/assets/img/docking-arena.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Fikri Fauzi</a>
+<nav aria-label="Main"><a href="projects.html">Projects</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+<button id="theme" type="button" aria-label="Switch between light and dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg></button>
+</div></header>
+<main id="main">
+<div class="wrap hero">
+<div>
+<h1>I build robots and sensor systems that work in the field.</h1>
+<p class="lead">I’m Fikri Fauzi, a robotics and IoT engineer in Indonesia. My work runs from robot navigation and sensor fusion to monitoring systems for mines, rivers and fish farms.</p>
+<div class="actions"><a class="button" href="projects.html">See all projects</a><a class="button quiet" href="#contact">Get in touch</a></div>
+</div>
+<figure class="plot">
+<svg viewBox="-14 -14 328 328" role="img" aria-label="Top view of a robot path that curves around a diagonal row of cones and ends at the dock">
+<path class="grid" d="M0 100H300M0 200H300M100 0V300M200 0V300"/><rect class="arena" width="300" height="300"/>
+<g class="cones"><circle cx="100" cy="200" r="6"/><circle cx="114" cy="186" r="6"/><circle cx="129" cy="171" r="6"/><circle cx="143" cy="157" r="6"/><circle cx="157" cy="143" r="6"/><circle cx="171" cy="129" r="6"/><circle cx="186" cy="114" r="6"/></g>
+<polyline class="path" pathLength="1" points="31,50 34,50 41,52 47,54 54,58 61,60 70,60 82,61 94,61 104,60 116,59 127,57 139,55 150,54 162,52 172,51 184,51 194,52 201,56 207,64 214,73 219,82 224,92 227,103 230,114 232,125 233,137 233,149 233,160 232,172 231,184 230,195 228,207 227,218 227,229 227,235"/>
+<circle cx="31" cy="50" r="6" fill="currentColor"/><text x="20" y="32">Start</text>
+<rect class="goal" x="230" y="241" width="20" height="20" rx="3"/><text x="256" y="256">Dock</text>
+</svg>
+<figcaption>A path my robot learned by trial and error, recorded in simulation. <a href="project.html?id=dqn-docking">See it on the real robot</a></figcaption>
+</figure>
+</div>
+<section id="work"><div class="wrap">
+<h2>Selected projects</h2>
+<div id="featured"></div>
+<p class="more"><a class="button" href="projects.html">See all <span data-total>10</span> projects</a></p>
+</div></section>
+<section id="about"><div class="wrap about">
+<div><h2>About</h2>
+<p>I studied Electrical Engineering at Universitas Pendidikan Indonesia, where my thesis covered indoor localization for robots.</p>
+<p>At MARNOV, I work on connected devices from sensor to dashboard. I also build and study robots in ROS.</p></div>
+<dl class="skills">
+<div><dt>Robotics</dt><dd>ROS 1 and ROS 2, Gazebo, Nav2, sensor fusion, reinforcement learning</dd></div>
+<div><dt>Embedded and IoT</dt><dd>ESP32, STM32, Jetson Nano, LoRa, 4G, sensor integration</dd></div>
+<div><dt>Software</dt><dd>Python, C++, JavaScript, PyTorch, YOLO, React, Firebase</dd></div>
+</dl>
+</div></section>
+<section id="contact"><div class="wrap">
+<h2>Let’s talk about your project or team.</h2>
+<div class="actions" data-contact></div>
+</div></section>
+</main>
+<footer><div class="wrap">Fikri Fauzi, Indonesia</div></footer>
+<script src="assets/projects.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
