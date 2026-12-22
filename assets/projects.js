@@ -37,7 +37,7 @@ const PROJECTS = [
     body: [
       'Ultra-wideband (UWB) radio gives an absolute position indoors, but it is noisy, especially in height. Visual-inertial odometry (VIO) is smooth but drifts. Fusing them aims to keep the strengths of both.',
       'The system runs in ROS and Gazebo. Four simulated anchors measure distances to the robot, least squares turns them into a position, and an EKF fuses that with the camera odometry.',
-      'Most of the gain is in height. Horizontal error improved by about 15%. The work is simulation only, with a near-ideal VIO model that is more accurate on its own than the fused result.',
+      'Most of the gain is in height. Horizontal error improved by about 15%. The work is simulation only.',
     ],
     points: ['3D multilateration from four UWB anchors', 'EKF configuration with robot_localization', 'Evaluation against time-aligned ground truth', 'Recorded data and script published for reproduction'],
     tags: ['ROS', 'Gazebo', 'EKF', 'UWB', 'Sensor fusion', 'Python'],
