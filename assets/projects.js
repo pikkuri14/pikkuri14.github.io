@@ -28,7 +28,7 @@ const PROJECTS = [
     links: [['Code and full results', 'https://github.com/pikkuri14/turtlebot3_drlnav'], ['Original framework', 'https://github.com/tomasvr/turtlebot3_drlnav']],
   },
   {
-    id: 'uwb-vio-fusion', featured: true, category: 'Robotics',
+    id: 'uwb-vio-fusion', category: 'Robotics',
     title: 'UWB and Visual-Inertial Fusion for Indoor Localization',
     summary: 'An Extended Kalman Filter that combines radio ranging with visual-inertial odometry to locate a robot indoors in 3D.',
     context: 'Undergraduate thesis, Universitas Pendidikan Indonesia, 2024',
@@ -43,6 +43,24 @@ const PROJECTS = [
     tags: ['ROS', 'Gazebo', 'EKF', 'UWB', 'Sensor fusion', 'Python'],
     gallery: [['uwb-path.webp', 'Position before and after fusion'], ['uwb-rmse.webp', 'Error by axis'], ['uwb-sensors.webp', 'Sensor placement on the TurtleBot3']],
     links: [['Code and data', 'https://github.com/pikkuri14/UWB-VIO-FUSE']],
+  },
+  {
+    id: 'landslide-monitoring', featured: true, category: 'Mining',
+    title: 'Landslide and Blast Vibration Monitoring for Open-Pit Mines',
+    summary: 'Solar-powered GNSS stations that track slope movement at millimeter level with PPK and RTK positioning.',
+    context: 'Installed at an open-pit mine',
+    cover: 'landslide-0.webp', alt: 'GNSS base station and rover station overlooking an open-pit mine',
+    facts: [['Within 3 mm', 'average offset per axis, 67-minute field test'], ['PPK and RTK', 'positioning over 4G or LoRa'], ['500 Hz', 'vibration recording during blasts']],
+    body: [
+      'Slopes in an open pit can move slowly before they fail. A fixed base station and rover stations on the slope compare satellite carrier phase to measure that movement.',
+      'The link is chosen at installation. With 4G coverage, stations upload raw GNSS data every 15 minutes for PPK processing in the cloud. Where there is no mobile signal, the base sends RTK corrections over LoRa every second and each rover returns its position once a minute.',
+      'In a 67-minute field test, single readings from one rover stayed within about 9 mm of the starting point on each horizontal axis. The running average ended about 1 mm east and 2.4 mm south of it.',
+      'An accelerometer set into the rock, away from the pole and its wind vibration, records each blast. The server converts the data to peak particle acceleration and velocity. In LoRa mode, the full recording stays on the SD card to keep the radio link free.',
+    ],
+    points: ['ZED-F9P dual-band GNSS (L1/L5) in base and rover', 'Choke-ring antenna and ground plane against reflected signals', 'ADXL355 accelerometer coupled to the ground', 'Off-grid power: 20 Wp solar, MPPT and 25 Ah lithium battery'],
+    tags: ['GNSS', 'RTK', 'PPK', 'LoRa', '4G', 'Solar', 'Geotechnical monitoring'],
+    gallery: [['landslide-base.webp', 'Base station with choke-ring antenna'], ['landslide-east.webp', 'Field data, east axis in mm: raw (orange) and running average (blue)'], ['landslide-rover.webp', 'Rover station with ground plane'], ['landslide-north.webp', 'Field data, north axis in mm: raw (orange) and running average (blue)']],
+    links: [],
   },
   {
     id: 'smart-mine', featured: true, category: 'Mining',
