@@ -79,7 +79,7 @@ const PROJECTS = [
     links: [],
   },
   {
-    id: 'dissolved-oxygen', featured: true, category: 'Water and environment',
+    id: 'dissolved-oxygen', category: 'Water and environment',
     title: 'Dissolved Oxygen Monitoring for Lake Aquaculture',
     summary: 'A solar-powered station that sends live oxygen and temperature readings from floating fish farms.',
     context: 'Built at MARNOV',
@@ -174,7 +174,7 @@ const PROJECTS = [
     links: [],
   },
   {
-    id: 'rain-gauge', category: 'Water and environment',
+    id: 'rain-gauge', featured: true, category: 'Water and environment',
     title: 'Ombrometer: Automatic Rainfall Monitoring',
     summary: 'Tipping-bucket rain gauges that measure rainfall automatically and report to a web dashboard.',
     context: 'Built at MARNOV',
@@ -182,11 +182,11 @@ const PROJECTS = [
     facts: [['Every 5 min', 'rainfall is recorded'], ['Hall sensor', 'counts each bucket tip'], ['Alerts', 'sent from the dashboard']],
     body: [
       'Each station counts the tips of a small bucket and converts them to rainfall, so nobody has to read the gauge by hand.',
-      'Operators see current rainfall, station health and history on one web dashboard.',
+      'Operators see current rainfall, station health and history on one web dashboard. A live map shows which stations report rain, no rain or an alert and which are offline, with battery level and signal for each one.',
     ],
-    points: ['Automatic rainfall measurement', 'Device health monitoring', 'Historical records', 'Rainfall alerts'],
+    points: ['Automatic rainfall measurement', 'Live station map with status filters', 'Device health monitoring', 'Historical records', 'Rainfall alerts'],
     tags: ['IoT', 'Hydrology', 'Web dashboard'],
-    gallery: [['ombrometer-3.webp', 'Daily rainfall chart']],
+    gallery: [['ombrometer-map.webp', 'Live map of rain gauge stations across West Java, beside water level and rainfall lists'], ['ombrometer-3.webp', 'Daily rainfall chart']],
     links: [],
   },
 ];
